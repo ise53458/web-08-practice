@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lab 08 – API Fetch</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 2rem auto; }
+    #status { color: gray; min-height: 1.5em; }
+    #output { margin-top: 1rem; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+  <h1>API Explorer</h1>
+  <button id="load-btn">Load Data</button>
+  <p id="status"></p>
+  <div id="output"></div>
+
+  <script>
+    // TODO: implement fetchData() using async/await
+    // TODO: handle loading state, HTTP errors, network errors
+    // TODO: render results into #output
+    document.getElementById("load-btn").addEventListener("click", fetchData);
+
+    async function fetchData() {
+      // your code here
+    }
+  </script>
+</body>
+</html>
